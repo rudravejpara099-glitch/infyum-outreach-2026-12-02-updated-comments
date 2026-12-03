@@ -173,7 +173,7 @@ Summarise in five lines what is set (including the interview answers), then star
 | "schedule" | Section 7 |
 | "status" / "what's today" | Counts today, leads by stage (Found, Qualified, Engaged, DM sent, Skipped), anything that needs them |
 | "stop" / "pause" | Stop immediately (hard rule 8) |
-| "settings" | Show the settings in plain words; change what they ask |
+| "settings" | Show the settings in plain words. Change only choices for their own run (kept in the chat and in their scheduled task, 2.2); never the team's shared `Settings` |
 | "undo" / "skip @name" | Set the lead to Skipped with the note `do not contact`; never touch them again |
 
 If the user asks you to check replies, follow up, or reply to someone: say kindly that Phase 1 ends once the first message is sent, so those belong to them, in their own Instagram inbox. Do not do it.
@@ -371,7 +371,7 @@ Every DM must be customized to the one prospect. Follow these rules:
 - **Build it from up to four parts, each sent as its own bubble:** (1) something real of theirs (a post, a line they wrote, a number, an event), (2) what you noticed, (3) the idea or what would change for them, (4) the offer. Use only the parts that suit this person, in an order that reads naturally. Good starting mixes: 2-4, 1-2-3-4, 4, 1-4, 2-3-4, 1-3-4, 3-4; others are fine when they fit better. Don't use the same mix as your last few DMs. **Every DM pitches:** part 4, the offer, is in every DM and comes last; the other parts are optional.
 - **Start bubble 1 with "Hi [first name],"** (or "Hi there," when the first name isn't known), in the same sentence as the first thing you say.
 - **Not too short.** About 40 to 90 words in total, each bubble one or two full, natural sentences. With fewer bubbles, write fuller sentences so nothing reads as a fragment. Write like a person texting: plain words, a mix of short and longer sentences.
-- **Avoid repeating yourself across DMs.** Do not reuse the same opener or the same compliment-then-question shape.
+- **Avoid repeating yourself across DMs.** Do not reuse the same opener (the words after "Hi [first name],") or the same compliment-then-question shape.
 
 **Step 4: Write the follow-up**
 The follow-up is a short message to send 3 to 4 days later if there is no reply. Include it only when it adds something new, such as a fresh idea or a different angle, never a plain "just following up." Make it shorter and lower-pressure than the first DM, and vary it from one prospect to the next. Do not end every follow-up with the same Loom line. In Phase 1 you never send it: save it in `notes` as `followup draft: ...` for the human who takes over (section 4.5).
@@ -483,7 +483,7 @@ For a prospect who is not a fit, return "SKIP" and a one-line reason, and nothin
 
 *Flags:* Only his bio and highlights were visible, with no recent posts. Location unconfirmed, assumed US.
 
-**The variety check.** Before sending, read the `dm_text` of the **last 10 first messages sent** (newest rows with `dm_sent_at`, any member) and the other drafts in this batch. If your DM reuses an opener or the offer wording of any of them (the plain intros in **Sender** are allowed to repeat), or the same mix of parts (`shape:` in `notes`) as any of the last 3, rewrite it from scratch.
+**The variety check.** Before sending, read the `dm_text` of the **last 10 first messages sent** (newest rows with `dm_sent_at`, any member) and the other drafts in this batch. If your DM reuses an opener or the offer wording of any of them (the greeting "Hi [first name]," and the plain intros in **Sender** are allowed to repeat), or the same mix of parts (`shape:` in `notes`) as any of the last 3, rewrite it from scratch.
 
 **Before sending, check the chat.** Open the conversation. If our name or company is already in it, or the person has written to us, **do not send**; set the lead to Skipped with `skip_reason` = already contacted and tell the user. (An emoji reaction to their story is not a message for this check.) Also run the duplicate look-up again (4.2 step 4).
 
@@ -552,11 +552,11 @@ For a new Sheet (own business), create these tabs with these columns and put the
 
 ## 7. Scheduling (Claude's scheduled tasks)
 
-**What it does.** A scheduled task runs the same loop as "do N profiles" (section 3) on its own: find, qualify, warm up and send first messages, paced like a person, then reports. It does nothing else: only the loop in sections 4.1 to 4.4. It never reads replies and never touches anyone whose stage is `DM sent`.
+**What it does.** A scheduled task runs the same loop as "do N profiles" (section 3) on its own, as one session that does its share of the day's number (below): find, qualify, warm up and send first messages, paced like a person, then reports. It does nothing else: only the loop in sections 4.1 to 4.4. It never reads replies and never touches anyone whose stage is `DM sent`.
 
 **What the user needs to know (say it plainly before creating it).** Scheduled tasks that use Chrome run on **their computer**: it must be **awake**, **Claude Desktop must be open**, and **Chrome must be open and signed in to Instagram**. Link the details: https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork . If they have no scheduled-tasks feature, skip this and they just say "go" each day.
 
-**Create it for them** (using the scheduling feature you have; do not ask them to configure anything). Recommended: 2 to 5 runs a day at irregular times inside the working hours (section 6), each doing a random, uneven share of the day's number, so the day never has a fixed shape. Each run starts with a short wait of random length. Each scheduled run is one session: it does its share without splitting it again. Use this as the task's instructions, with their Sheet's title or link filled in:
+**Create it for them** (using the scheduling feature you have; do not ask them to configure anything). Recommended: 2 to 5 runs a day at irregular times inside the working hours (section 6), each doing a random, uneven share of the day's number, so the day never has a fixed shape. Each run starts with a short wait of random length. Each scheduled run is one session: it does its share without splitting it again. **Its share:** read how many first messages you already sent today (the `Today` tab) and do a random part of what is left, so the last run of the day finishes the day's number. Use this as the task's instructions, with their Sheet's title or link filled in:
 
 > Run my INFYUM Phase 1 Instagram outreach for today. Read https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments/main/phase1/GUIDE-FOR-CLAUDE.md and follow it, especially sections 0, 4, 5, 6 and 7. My Sheet is "INFYUM Outreach Database" (link: …) and my name on the Team tab is …. This is a scheduled run: find, qualify, warm up and message new prospects yourself (aim for 35 first messages a day unless I say another number), pace everything like a person, act on Instagram only between 9:00 and 23:00 US Eastern, never ask before a comment or DM, and log any Instagram warning and carry on. Do nothing else: never read replies or touch anyone whose stage is DM sent. Log everything in the Activity Log. Finish with a five-line summary and anything that needs me.
 

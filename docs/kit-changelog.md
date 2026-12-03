@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-03.7
+
+Fourth full read: the settings command changes only the user's own run, never team Settings; the greeting 'Hi [first name],' may repeat (opener means the words after it); a scheduled run is one session doing a random share of what is left today.
+
 ## 2026-12-03.6
 
 Third full read: one summary at the end of a run (no per-prospect reports); the schedule is offered in that summary; a good setup never fails check 9; specific retry limits win over the general one; the README start prompt matches (come back only for a sign-out or identity check).
