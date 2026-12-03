@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-03.5
+
+Second full read: 'go' means the full run (the one-prospect command is 'engage' or 'next'); only a sign-out or identity check stops to ask, everything else is a note and carry on; marketing teachers still get an offer last (a partnership); each scheduled run is one session.
+
 ## 2026-12-03.4
 
 Fixes from an independent full read (no rule changed): warnings never make Claude stop to ask; the stop list always includes an identity check; exactly N stops at the window and finishes next window, never relaxing a rule; the team skip list is checked in 4.1 and 4.2; pre-logged comment and DM lines stay unconfirmed if the action fails; the marketing-teacher case still puts its offer last; per-profile output goes to the Sheet, the user gets one summary; a DM after a warm-up cut off by the window goes early next session; the guide starts with a read-it-all instruction and ends with END OF GUIDE.

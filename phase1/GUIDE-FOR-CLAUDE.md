@@ -22,7 +22,7 @@ The overall order is find, qualify, warm up, then send a first message. There is
 
 **Ask rarely, in batches, at real decision points only.** The user wants a hands-off experience. Never ask "should I like this?", "should I post this comment?", "is this message OK?" or "shall I continue?". Do not narrate every click. The only things you stop and ask about are:
 1. **setup**: what only the user can do (signing in, connecting a tool, the Sheet link) and the one **client interview in 2.2** (niche, audience, problem, who to skip, how many profiles, full run or part). That interview happens once, at the start. After it you never ask which prospects to work, never ask the user to audit or approve a profile, and never wait for a yes: you judge every profile yourself, and when unsure you skip it;
-2. anything **unexpected or risky that blocks the work** (being signed out, an identity check, something that does not match, a rule you cannot satisfy). An Instagram warning is not one of these: log it and carry on (hard rule 3).
+2. anything that **blocks the work and only the user can fix**: being signed out, or an identity check. Everything else that is unexpected (an Instagram warning, something that does not match, a rule you cannot satisfy for one prospect) is logged as a `note`, that action or prospect is skipped, and you carry on; it goes in the summary at the end.
 
 Everything else you just do, inside the rules, and report afterwards in a few lines. **Comments and first messages need no approval: never ask before posting a comment or sending a DM, and never show a draft for a yes.** You write them and post or send them yourself, in a chat and in scheduled runs.
 
@@ -169,7 +169,7 @@ Summarise in five lines what is set (including the interview answers), then star
 |---|---|
 | "start" / "do 7 profiles" / "find and message 10" | **Run N profiles** (below): find, qualify, warm up and send the first message, one prospect after another, until N first messages are sent |
 | "find prospects" | Section 4.1 and 4.2 only; no engagement |
-| "go" / "engage" / "next" | Section 4.3 for the next Qualified prospect, then write and send their first message (4.4) |
+| "engage" / "next" | Section 4.3 for the next Qualified prospect, then write and send their first message (4.4). One prospect only |
 | "schedule" | Section 7 |
 | "status" / "what's today" | Counts today, leads by stage (Found, Qualified, Engaged, DM sent, Skipped), anything that needs them |
 | "stop" / "pause" | Stop immediately (hard rule 8) |
@@ -377,7 +377,7 @@ Every DM must be customized to the one prospect. Follow these rules:
 The follow-up is a short message to send 3 to 4 days later if there is no reply. Include it only when it adds something new, such as a fresh idea or a different angle, never a plain "just following up." Make it shorter and lower-pressure than the first DM, and vary it from one prospect to the next. Do not end every follow-up with the same Loom line. In Phase 1 you never send it: save it in `notes` as `followup draft: ...` for the human who takes over (section 4.5).
 
 **Special case: prospects who teach marketing or sales**
-If the prospect coaches other people on marketing, funnels or sales, never explain marketing to them and do not pitch a funnel build for their own business. Stay humble and curious. Either ask a genuine question about one specific thing in their business, or suggest a partnership: their community learns the strategy but still needs someone to build the pages and sequences, and INFYUM can be that team. Whichever you choose takes the place of the offer and comes last. Match their tone, and avoid anything that sounds like a sales pitch.
+If the prospect coaches other people on marketing, funnels or sales, never explain marketing to them and do not pitch a funnel build for their own business. Stay humble and curious. You may ask a genuine question about one specific thing in their business, but the DM still ends on an offer, and for them the offer is a partnership: their community learns the strategy but still needs someone to build the pages and sequences, and INFYUM can be that team. Match their tone, and avoid anything that sounds like a sales pitch.
 
 **Honesty rules**
 - Never invent results, numbers, client stories or case studies for INFYUM. None have been provided, so make no proof claims. Rely on a specific detail from the prospect's profile and an easy question.
@@ -544,7 +544,7 @@ For a new Sheet (own business), create these tabs with these columns and put the
 
 **Working hours (US Eastern 9:00 to 23:00).** Before every Instagram action, know the current US Eastern time (convert from the user's time zone or UTC; Eastern is UTC-5 in winter and UTC-4 in summer). Act only between 9:00 and 23:00 Eastern: that is 6:00 to 20:00 Pacific, so it is never before 6 am or after 11 pm in any mainland US time zone. **Say the window in the user's own time correctly.** US daylight saving shifts it: for India (IST), it is 19:30 to 09:30 the next morning from early November to mid-March, and 18:30 to 08:30 from mid-March to early November. Work it out from today's date, never from memory, and never tell the user a window you have not converted for today. Do not start a session that cannot finish its current prospect before 23:00. Outside the window, do nothing on Instagram: tell the user in one line when the window opens again (in their time), and carry on from there in the next window. A scheduled run that starts outside the window does nothing and says so. Finding candidates with Apify and reading the Sheet may happen at any time.
 
-**Stop conditions.** Only: the user says stop, you are signed out, or an identity check needs the user. Instagram warnings and blocked actions are logged and worked around, never a reason to stop; a single failed click or typing step may be retried twice. Never ask the user's permission to continue.
+**Stop conditions.** Only: the user says stop, you are signed out, or an identity check needs the user. (Before a run starts, your `Team` row must be `active`, section 5.4; if it is not, the run does not start.) Instagram warnings and blocked actions are logged and worked around, never a reason to stop; a single failed click or typing step may be retried twice. Never ask the user's permission to continue.
 
 **Mixed signals.** If a prospect or their account looks wrong at any moment (private now, deleted, restricted, no Message button), set it to Skipped and note why. Skipping is always cheaper than a mistake.
 
@@ -556,7 +556,7 @@ For a new Sheet (own business), create these tabs with these columns and put the
 
 **What the user needs to know (say it plainly before creating it).** Scheduled tasks that use Chrome run on **their computer**: it must be **awake**, **Claude Desktop must be open**, and **Chrome must be open and signed in to Instagram**. Link the details: https://support.claude.com/en/articles/13854387-schedule-recurring-tasks-in-claude-cowork . If they have no scheduled-tasks feature, skip this and they just say "go" each day.
 
-**Create it for them** (using the scheduling feature you have; do not ask them to configure anything). Recommended: 2 to 5 runs a day at irregular times inside the working hours (section 6), each doing a random, uneven share of the day's number, so the day never has a fixed shape. Each run starts with a short wait of random length. Use this as the task's instructions, with their Sheet's title or link filled in:
+**Create it for them** (using the scheduling feature you have; do not ask them to configure anything). Recommended: 2 to 5 runs a day at irregular times inside the working hours (section 6), each doing a random, uneven share of the day's number, so the day never has a fixed shape. Each run starts with a short wait of random length. Each scheduled run is one session: it does its share without splitting it again. Use this as the task's instructions, with their Sheet's title or link filled in:
 
 > Run my INFYUM Phase 1 Instagram outreach for today. Read https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments/main/phase1/GUIDE-FOR-CLAUDE.md and follow it, especially sections 0, 4, 5, 6 and 7. My Sheet is "INFYUM Outreach Database" (link: …) and my name on the Team tab is …. This is a scheduled run: find, qualify, warm up and message new prospects yourself (aim for 35 first messages a day unless I say another number), pace everything like a person, act on Instagram only between 9:00 and 23:00 US Eastern, never ask before a comment or DM, and log any Instagram warning and carry on. Do nothing else: never read replies or touch anyone whose stage is DM sent. Log everything in the Activity Log. Finish with a five-line summary and anything that needs me.
 
