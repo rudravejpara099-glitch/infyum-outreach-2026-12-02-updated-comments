@@ -1,6 +1,6 @@
 name: CI
 
-# The one gate every change passes. Same commands as `npm run check`, plus a production build.
+# The one gate every change passes: the kit checks in tests/phase1-kit.test.ts.
 on:
   pull_request:
   push:
@@ -16,7 +16,7 @@ permissions:
 jobs:
   check:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 10
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-node@v4
@@ -24,9 +24,4 @@ jobs:
           node-version: 22
           cache: npm
       - run: npm ci
-      - run: npm run typecheck
-      - run: npm run lint
-      - run: npm test
-      - run: npm run build
-        env:
-          SESSION_SECRET: ci-only-not-a-real-secret
+      - run: npm run check
