@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-03.9
+
+Sixth full read: the free sample offer setting is an extra and never removes the three DM offers in 4.4 (the offer itself is unchanged).
+
 ## 2026-12-03.8
 
 Fifth full read: a warning is logged as a warning line (not a note); the summary comes once at the end of a run, not after each session.
