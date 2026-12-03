@@ -2,7 +2,7 @@
 // PreToolUse guard. Exit code 2 blocks the action and shows the message to Claude.
 // Write/Edit: blocks secrets files, generated code, frozen history.
 // Bash: blocks `git push` straight to main (GitHub cannot enforce this on a free private repo, so this is the
-//       safeguard for Claude sessions; people and other tools are covered by the pull-request rule in AGENTS.md).
+//       safeguard for Claude sessions; people and other tools are covered by the pull-request rule in CLAUDE.md).
 import { readFileSync } from "node:fs";
 import { spawnSync } from "node:child_process";
 import path from "node:path";
@@ -75,6 +75,6 @@ if (normalized.includes("/node_modules/")) {
   block("node_modules is generated. Change package.json and run npm install instead.");
 }
 if (normalized.includes("/docs/archive/")) {
-  block("docs/archive/ is frozen history. Put current facts in docs/STATUS.md or a decision record.");
+  block("docs/archive/ is frozen history. Put current facts in a decision record (docs/decisions/).");
 }
 process.exit(0);

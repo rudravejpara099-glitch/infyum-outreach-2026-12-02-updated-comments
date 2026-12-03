@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-03.3
+
+Small fixes from a new-user dry run: a failed like is logged and skipped instead of stopping the run (matches hard rule 3); 4.4 no longer mentions a follow-up; the first name is used inside the messages, not to sign them.
+
 ## 2026-12-03.2
 
 Working hours (section 6): say the window in the user's own time for today's date; for India it is 19:30 to 09:30 IST in US winter and 18:30 to 08:30 IST in US summer. The repository now holds only the kit (decision 0008).
