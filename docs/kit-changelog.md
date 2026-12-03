@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-03.2
+
+Working hours (section 6): say the window in the user's own time for today's date; for India it is 19:30 to 09:30 IST in US winter and 18:30 to 08:30 IST in US summer. The repository now holds only the kit (decision 0008).
+
 ## 2026-12-03.1
 
 Industries, warm-up, hours and sessions (decision 0007): any business in credit, tax, funding, real estate or wellness/fitness; INFYUM skip list by exact username; a random 4 to 10 posts per prospect, each liked and commented on as it is opened, and every story frame; skip no or negligible engagement and profiles with 10 posts or fewer; Instagram actions only 9:00 to 23:00 US Eastern; exactly N profiles in 2 to 5 random sessions; never ask before a comment or DM; score and brief written at qualify.
