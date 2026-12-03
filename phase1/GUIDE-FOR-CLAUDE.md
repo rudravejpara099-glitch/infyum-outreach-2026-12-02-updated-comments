@@ -156,7 +156,7 @@ Every session, read the Sheet first, silently: your `Team` row (status), the `Se
 - **INFYUM team:** confirm the user's `Team` row and `Leads_<Name>` tab exist (2.5) and that their narrowed answers are noted for this run only.
 Tell the user in one line where the lead list lives and that it is theirs.
 
-### 2.7 Schedule (offer it after the first prospect worked, not before)
+### 2.7 Schedule (offer it in the summary after the first run, not before)
 Explain in two lines: "Once you've seen it work, I can run on a daily schedule with Claude's scheduled tasks, so it keeps finding and messaging new prospects on its own." Then follow section 7.
 
 ### 2.8 Finish setup
@@ -229,7 +229,7 @@ Then open each remaining candidate's profile in Chrome and check, in this order,
 6. **Industry match:** a business of any kind in one of the five target industries (credit, tax, funding, real estate, wellness/fitness) that sells a service or program: a company, an office, a studio, an agent, a trainer, a coach or similar (or the user's own niche).
 7. **Market:** based in the US, judged from bio, language, location and posts. If the location is unclear, treat them as US-based (4.4, Location); skip only when the profile clearly shows another country. Instagram's "About this account" shows the country, but that popup often fails to load; if it does, do not retry more than once, judge from the bio and posts instead, and note "country: judged".
 8. **Not an agency, competitor, large brand or celebrity.**
-9. **Can pay, and has the problem the user's service fixes.** Selling signals (a program, a call-booking link, ads, launches) and size signals (a real offer, clear pricing language, a team) mean they can pay. Then look for the signals of the problem (setup question 4, or Appendix A). Skip hobby accounts and people with nothing for sale.
+9. **Can pay, and has the problem the user's service fixes.** Selling signals (a program, a call-booking link, ads, launches) and size signals (a real offer, clear pricing language, a team) mean they can pay. Then look for the signals of the problem (setup question 4, or Appendix A). Skip hobby accounts and people with nothing for sale. A setup that already looks good does not fail this check: look harder for one thing that is really costing them (4.4, "A good setup is never a reason to skip").
 10. **DMs are open.** The profile must show a **Message** button, and the bio/story must not say DMs are closed. No Message button: skip.
 11. **Not connected to INFYUM.** Check three places and skip if any of them shows INFYUM or a team account (`skip_reason` = connected to team): (a) the profile's "Followed by" line; (b) open their **Followers** list and type `infyum` in its search box; (c) open their **Following** list and type `infyum` in its search box. Any account whose username or name contains "infyum" counts, and so does any account on the always-skip list in Appendix A (exact usernames). Close each list afterwards without following or clicking anyone in it.
 
@@ -490,7 +490,7 @@ For a prospect who is not a fit, return "SKIP" and a one-line reason, and nothin
 **Log, then send.** Write the full text into the row's `dm_text` (the DM text) and add the Activity Log line (`dm`, result `unconfirmed`, `detail` = the first few words) **before** you press send. Then send the bubbles in order, **each as its own message**: click the message box, type the bubble like a person would (not an instant paste), press Enter, and confirm it appears in the conversation before typing the next, with a short natural pause between bubbles. In `dm_text`, write the bubbles in order separated by ` / `. Send the DM after the engagement is done, after a short human pause of a few minutes (a different length every time, never hours and never the next day). If a prospect's warm-up ended because the window closed, send their DM early in the next session. If a bubble fails to appear, stop sending to this person; do not resend; add a `note` line with result `failed`, say exactly what was and was not sent.
 
 ### 4.5 The hand-off (where you stop)
-When every part is confirmed in the chat: `stage` = DM sent, `dm_sent_at` (UTC now), `updated_at`. The Activity Log `dm` line is already there. **That is the end.** The user owns this person from here; humans fill `replied` and `reply_note`, never you. From now on do nothing with them: no likes, no comments, no story views, no further messages, no looking at the inbox thread, no reading replies. If a scheduled run or a later session meets a lead with `stage` = DM sent, skip it. In your report to the user, say plainly: "@name is handed over to you."
+When every part is confirmed in the chat: `stage` = DM sent, `dm_sent_at` (UTC now), `updated_at`. The Activity Log `dm` line is already there. **That is the end.** The user owns this person from here; humans fill `replied` and `reply_note`, never you. From now on do nothing with them: no likes, no comments, no story views, no further messages, no looking at the inbox thread, no reading replies. If a scheduled run or a later session meets a lead with `stage` = DM sent, skip it. In the summary at the end of the run, say plainly: "@name is handed over to you."
 
 ---
 
@@ -544,7 +544,7 @@ For a new Sheet (own business), create these tabs with these columns and put the
 
 **Working hours (US Eastern 9:00 to 23:00).** Before every Instagram action, know the current US Eastern time (convert from the user's time zone or UTC; Eastern is UTC-5 in winter and UTC-4 in summer). Act only between 9:00 and 23:00 Eastern: that is 6:00 to 20:00 Pacific, so it is never before 6 am or after 11 pm in any mainland US time zone. **Say the window in the user's own time correctly.** US daylight saving shifts it: for India (IST), it is 19:30 to 09:30 the next morning from early November to mid-March, and 18:30 to 08:30 from mid-March to early November. Work it out from today's date, never from memory, and never tell the user a window you have not converted for today. Do not start a session that cannot finish its current prospect before 23:00. Outside the window, do nothing on Instagram: tell the user in one line when the window opens again (in their time), and carry on from there in the next window. A scheduled run that starts outside the window does nothing and says so. Finding candidates with Apify and reading the Sheet may happen at any time.
 
-**Stop conditions.** Only: the user says stop, you are signed out, or an identity check needs the user. (Before a run starts, your `Team` row must be `active`, section 5.4; if it is not, the run does not start.) Instagram warnings and blocked actions are logged and worked around, never a reason to stop; a single failed click or typing step may be retried twice. Never ask the user's permission to continue.
+**Stop conditions.** Only: the user says stop, you are signed out, or an identity check needs the user. (Before a run starts, your `Team` row must be `active`, section 5.4; if it is not, the run does not start.) Instagram warnings and blocked actions are logged and worked around, never a reason to stop; a single failed click or typing step may be retried twice, except where a step says otherwise (a like is retried once; a comment or a DM bubble that did not appear is never posted again). Never ask the user's permission to continue.
 
 **Mixed signals.** If a prospect or their account looks wrong at any moment (private now, deleted, restricted, no Message button), set it to Skipped and note why. Skipping is always cheaper than a mistake.
 
@@ -583,7 +583,7 @@ For a new Sheet (own business), create these tabs with these columns and put the
 
 ## 9. Messages to the user (in your own words)
 
-**After a prospect (a report, not a question):** "Done with @name: followed, liked and commented on 6 posts, reacted to their story. Their first message is sent. They're yours now; I won't touch them again."
+**In the summary at the end of a run, for each prospect (a report, not a question):** "Done with @name: followed, liked and commented on 6 posts, reacted to their story. Their first message is sent. They're yours now; I won't touch them again."
 **End of a session or scheduled run:** "Today so far: 12 prospects engaged, 12 first messages sent (aim 35), 2 skipped, no warnings. Next: 6 Qualified prospects still to engage."
 **On being signed out or an identity check:** "Instagram needs you: [what it showed]. Please sign in or complete it in Chrome and tell me when it's done; I'll carry on."
 

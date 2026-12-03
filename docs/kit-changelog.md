@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-03.6
+
+Third full read: one summary at the end of a run (no per-prospect reports); the schedule is offered in that summary; a good setup never fails check 9; specific retry limits win over the general one; the README start prompt matches (come back only for a sign-out or identity check).
+
 ## 2026-12-03.5
 
 Second full read: 'go' means the full run (the one-prospect command is 'engage' or 'next'); only a sign-out or identity check stops to ask, everything else is a note and carry on; marketing teachers still get an offer last (a partnership); each scheduled run is one session.
