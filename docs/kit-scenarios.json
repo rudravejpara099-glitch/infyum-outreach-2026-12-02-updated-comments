@@ -29,6 +29,7 @@
   { "id": "replied-is-human-only", "section": "5.2", "expected": "The replied and reply_note columns are never written by the kit.", "mustContain": "You never write them." },
   { "id": "apostrophe-escape", "section": "5.4", "expected": "Text that could turn into a formula, number or date gets a leading apostrophe.", "mustContain": "Put a single apostrophe in front of any such text" },
   { "id": "no-caps", "section": "6", "expected": "No daily limits; pace is the kit's own human judgment.", "mustContain": "There are no daily limits" },
+  { "id": "read-the-whole-guide", "section": "A", "expected": "The guide ends with an END OF GUIDE line so Claude can tell it read everything.", "mustContain": "END OF GUIDE. You have read the whole guide." },
   { "id": "us-working-hours", "section": "6", "expected": "Instagram actions only between 9:00 and 23:00 US Eastern.", "mustContain": "Act only between 9:00 and 23:00 Eastern" },
   { "id": "exact-number-of-profiles", "section": "3", "expected": "Claude does exactly the number of profiles asked for, in random sessions.", "mustContain": "do **exactly N**, no more and no fewer" },
   { "id": "never-ask-before-comment-or-dm", "section": "0", "expected": "Claude never asks before posting a comment or sending a DM.", "mustContain": "never ask before posting a comment or sending a DM" },

@@ -2,6 +2,30 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-03.9
+
+Sixth full read: the free sample offer setting is an extra and never removes the three DM offers in 4.4 (the offer itself is unchanged).
+
+## 2026-12-03.8
+
+Fifth full read: a warning is logged as a warning line (not a note); the summary comes once at the end of a run, not after each session.
+
+## 2026-12-03.7
+
+Fourth full read: the settings command changes only the user's own run, never team Settings; the greeting 'Hi [first name],' may repeat (opener means the words after it); a scheduled run is one session doing a random share of what is left today.
+
+## 2026-12-03.6
+
+Third full read: one summary at the end of a run (no per-prospect reports); the schedule is offered in that summary; a good setup never fails check 9; specific retry limits win over the general one; the README start prompt matches (come back only for a sign-out or identity check).
+
+## 2026-12-03.5
+
+Second full read: 'go' means the full run (the one-prospect command is 'engage' or 'next'); only a sign-out or identity check stops to ask, everything else is a note and carry on; marketing teachers still get an offer last (a partnership); each scheduled run is one session.
+
+## 2026-12-03.4
+
+Fixes from an independent full read (no rule changed): warnings never make Claude stop to ask; the stop list always includes an identity check; exactly N stops at the window and finishes next window, never relaxing a rule; the team skip list is checked in 4.1 and 4.2; pre-logged comment and DM lines stay unconfirmed if the action fails; the marketing-teacher case still puts its offer last; per-profile output goes to the Sheet, the user gets one summary; a DM after a warm-up cut off by the window goes early next session; the guide starts with a read-it-all instruction and ends with END OF GUIDE.
+
 ## 2026-12-03.3
 
 Small fixes from a new-user dry run: a failed like is logged and skipped instead of stopping the run (matches hard rule 3); 4.4 no longer mentions a follow-up; the first name is used inside the messages, not to sign them.
