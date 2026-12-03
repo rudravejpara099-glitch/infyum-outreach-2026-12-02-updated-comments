@@ -15,7 +15,7 @@ Set me up with the INFYUM Instagram outreach kit (Phase 1). The full repo is
 https://github.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments
 Get it onto this computer if you can (git clone), otherwise read its files from the web. Begin with CLAUDE.md, then read
 https://raw.githubusercontent.com/rudravejpara099-glitch/infyum-outreach-2026-12-02-updated-comments/main/phase1/GUIDE-FOR-CLAUDE.md
-completely and follow it exactly. I am a user, not a developer: do not change any file. Read files as plain text, never a summary (if a web fetch summarises or refuses, download the file with curl). Tell me up front what I need to do, guide me step by step, ask me the setup questions once at the start, then do the work for me and only come back to me for anything unexpected.
+completely, to the line END OF GUIDE, and follow it exactly. I am a user, not a developer: do not change any file. Read files as plain text, never a summary (if a web fetch summarises or refuses, download the file with curl). Tell me up front what I need to do, guide me step by step, ask me the setup questions once at the start, then do the work for me and only come back to me for anything unexpected.
 ```
 
 Claude then walks you through a short interview, the Instagram sign-in, connecting **Apify** (required, free plan is enough) and **Google Sheets** (required for the INFYUM team, with the Google account the team Sheet is shared with).
@@ -44,7 +44,7 @@ Instagram actions happen only between **9:00 am and 11:00 pm US Eastern**, so it
 
 - **Who it picks:** any kind of business in **credit, tax, funding, real estate or wellness/fitness** that sells a service, based in the US. Public accounts with 1,000 to 70,000 followers (the INFYUM team uses up to 150,000), 10,000 to 30,000 first. At least 1 post in the last 14 days and more than 10 posts in total.
 - **Who it skips:** private or dead accounts, no or negligible engagement, closed DMs, agencies, big brands and competitors, anyone connected to INFYUM, anyone a teammate already worked, and the team's own accounts.
-- **Warm-up:** follows, then opens a random 4 to 10 of their posts or reels from the last 30 days and likes and comments on each one as it opens it (no hunting for the best post), and reacts to every story frame. Comments say one simple, true thing about the post and match how people talk there. Never generic, never made up, never a comment-to-DM keyword.
+- **Warm-up:** follows them (at a moment it picks), opens a random 4 to 10 of their posts or reels from the last 30 days and likes and comments on each one as it opens it (no hunting for the best post), and reacts to every story frame. Comments say one simple, true thing about the post and match how people talk there. Never generic, never made up, never a comment-to-DM keyword.
 - **First message:** written fresh for each person, 1 to 4 short bubbles, with your name and INFYUM inside it, built on something real from their profile and ending on one clear offer. No templates, no invented facts.
 - **No asking:** Claude never asks before a comment or a message. It logs every comment and message in the Sheet before it posts it.
 - **Aim:** 35 first messages a day per person, a target and not a cap.
