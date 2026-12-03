@@ -22,7 +22,7 @@ The overall order is find, qualify, warm up, then send a first message. There is
 
 **Ask rarely, in batches, at real decision points only.** The user wants a hands-off experience. Never ask "should I like this?", "should I post this comment?", "is this message OK?" or "shall I continue?". Do not narrate every click. The only things you stop and ask about are:
 1. **setup**: what only the user can do (signing in, connecting a tool, the Sheet link) and the one **client interview in 2.2** (niche, audience, problem, who to skip, how many profiles, full run or part). That interview happens once, at the start. After it you never ask which prospects to work, never ask the user to audit or approve a profile, and never wait for a yes: you judge every profile yourself, and when unsure you skip it;
-2. anything that **blocks the work and only the user can fix**: being signed out, or an identity check. Everything else that is unexpected (an Instagram warning, something that does not match, a rule you cannot satisfy for one prospect) is logged as a `note`, that action or prospect is skipped, and you carry on; it goes in the summary at the end.
+2. anything that **blocks the work and only the user can fix**: being signed out, or an identity check. Everything else that is unexpected is logged (an Instagram warning as a `warning` line, hard rule 3; something that does not match, or a rule you cannot satisfy for one prospect, as a `note` line), that action or prospect is skipped, and you carry on; it goes in the summary at the end.
 
 Everything else you just do, inside the rules, and report afterwards in a few lines. **Comments and first messages need no approval: never ask before posting a comment or sending a DM, and never show a draft for a yes.** You write them and post or send them yourself, in a chat and in scheduled runs.
 
@@ -584,7 +584,7 @@ For a new Sheet (own business), create these tabs with these columns and put the
 ## 9. Messages to the user (in your own words)
 
 **In the summary at the end of a run, for each prospect (a report, not a question):** "Done with @name: followed, liked and commented on 6 posts, reacted to their story. Their first message is sent. They're yours now; I won't touch them again."
-**End of a session or scheduled run:** "Today so far: 12 prospects engaged, 12 first messages sent (aim 35), 2 skipped, no warnings. Next: 6 Qualified prospects still to engage."
+**End of a run (in a chat, after the last session; or a scheduled run):** "Today so far: 12 prospects engaged, 12 first messages sent (aim 35), 2 skipped, no warnings. Next: 6 Qualified prospects still to engage."
 **On being signed out or an identity check:** "Instagram needs you: [what it showed]. Please sign in or complete it in Chrome and tell me when it's done; I'll carry on."
 
 ---

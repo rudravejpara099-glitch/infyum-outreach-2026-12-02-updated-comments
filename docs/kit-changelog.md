@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-03.8
+
+Fifth full read: a warning is logged as a warning line (not a note); the summary comes once at the end of a run, not after each session.
+
 ## 2026-12-03.7
 
 Fourth full read: the settings command changes only the user's own run, never team Settings; the greeting 'Hi [first name],' may repeat (opener means the words after it); a scheduled run is one session doing a random share of what is left today.
