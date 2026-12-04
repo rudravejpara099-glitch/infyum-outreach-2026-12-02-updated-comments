@@ -2,6 +2,10 @@
 
 Every change to `phase1/GUIDE-FOR-CLAUDE.md`, newest first. Added by `npm run kit:lock`; do not edit by hand.
 
+## 2026-12-04.2
+
+Full-read fixes: narrowed choices may go in the scheduled task text; no warm-up split across days; checklist stories match 4.3 (never the same emoji twice in a row, story_reactions, address check); the two exception posts get a like only; follow-ups only inside the window; re-lookup before the follow; post count differs from the last 3; the same offer may repeat but not its wording; skipped-at-check people need only a skip_reason. README matches follow-ups.
+
 ## 2026-12-04.1
 
 Rebuild (decision 0009): a checklist for every person at the top (checks, follow, engage, message); team check types each team username; chat check before the follow; always follow first; like every story frame, emoji only where it fits; random waits above minimums (20 s, 1 min, 5 min), never repeating; comment check and proof line logged; greeting in the prospect's style; partnership case removed, rare fourth big-idea offer behind a no-brainer check; up to 3 follow-ups only when there is no reply, found from the Sheet; window 11:00 to 22:00 Eastern; 3 to 5 scheduled runs with a random 0 to 120 minute start, task text word for word.

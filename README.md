@@ -1,6 +1,6 @@
 # INFYUM Instagram Outreach
 
-**Paste one prompt into Claude. It sets you up in about 5 minutes, then finds the right prospects on Instagram, warms them up like a real person, and sends a friendly first message. It stops once the first message is sent: from there, the conversation is yours.**
+**Paste one prompt into Claude. It sets you up in about 5 minutes, then finds the right prospects on Instagram, warms them up like a real person, and sends a friendly first message. If they don't reply, it sends up to 3 short follow-ups; the moment they reply, the conversation is yours.**
 
 Nothing to install, no files to download, no account to create with us.
 
